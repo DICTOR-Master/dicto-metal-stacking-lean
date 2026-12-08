@@ -1,7 +1,7 @@
 # Close-Packed Stackings: Keyed Assemblies Are Exactly the Stackings, in Lean
 
 A Lean 4 / Mathlib formalisation of the **combinatorial core of Theorem 6 of DICTO's paper** *A Key for the
-Close-Packed Stackings* (draft of 8 December 2026; the DICTO DOI is added at release), with the link between letter words
+Close-Packed Stackings* (paper #133, Version 1, 8 December 2026, DICTO DOI: 10.5281/zenodo.24973585), with the link between letter words
 and stackings and an abstract form of the paper's dot rule.
 
 Repository: <https://github.com/DICTOR-Master/dicto-metal-stacking-lean>.

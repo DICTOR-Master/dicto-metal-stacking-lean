@@ -36,12 +36,12 @@ classification:
   msc2020: ["52C22", "05C78"]
 
 sources:
-  - title: "A Key for the Close-Packed Stackings (draft of 8 December 2026; Theorem 6)"
+  - title: "A Key for the Close-Packed Stackings, paper #133, Version 1, 8 December 2026 (Theorem 6)"
     authors:
       - "DICTO"
-    id: "DICTO paper, A Key for the Close-Packed Stackings (DOI assigned at release)"
+    id: "doi:10.5281/zenodo.24973585"
     type: "paper"
-    location: "https://dictospheres.com"
+    location: "https://doi.org/10.5281/zenodo.24973585"
     relationship: "formalizes"
     note: >-
       The combinatorial core of Theorem 6 (rigidity and words) is formalised:
